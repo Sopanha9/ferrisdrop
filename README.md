@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.png" alt="ferrisdrop logo" width="220" />
+  <img src="assets/logo.png" alt="ferrisdrop logo" width="400" />
   <h1>ferrisdrop</h1>
   <p><strong>Blazing-fast local Wi-Fi file transfer & clipboard sync from your terminal.</strong></p>
   <p>
